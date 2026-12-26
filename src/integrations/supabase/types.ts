@@ -33,6 +33,7 @@ export type Database = {
           total_downloads: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           chamado_id?: string | null
           created_at?: string
@@ -87,6 +88,7 @@ export type Database = {
           ip_address: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           arquivo_id: string
           created_at?: string
@@ -127,6 +129,7 @@ export type Database = {
           user_id: string | null
           user_nome: string | null
         }
+        ComputedFields: never
         Insert: {
           acao: string
           created_at?: string
@@ -177,6 +180,7 @@ export type Database = {
           titulo: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           atribuido_a?: string | null
           cliente_id: string
@@ -232,6 +236,7 @@ export type Database = {
           uploaded_by: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           chamado_id: string
           created_at?: string
@@ -273,6 +278,7 @@ export type Database = {
           tipo: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           chamado_id: string
           conteudo?: string | null
@@ -311,6 +317,7 @@ export type Database = {
           is_primary: boolean
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cliente_id: string
           created_at?: string
@@ -354,6 +361,7 @@ export type Database = {
           telefone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cep?: string | null
           cidade?: string | null
@@ -409,6 +417,7 @@ export type Database = {
           tipo_hora_id: string
           valor_hora_extra: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           horas?: number
@@ -464,6 +473,7 @@ export type Database = {
           valor_materiais: number
           valor_total: number
         }
+        ComputedFields: never
         Insert: {
           aprovado_em?: string | null
           aprovado_por?: string | null
@@ -531,6 +541,7 @@ export type Database = {
           nome: string
           valor_hora_extra: number
         }
+        ComputedFields: never
         Insert: {
           contrato_id: string
           created_at?: string
@@ -570,6 +581,7 @@ export type Database = {
           vigencia_fim: string | null
           vigencia_inicio: string
         }
+        ComputedFields: never
         Insert: {
           cliente_id: string
           created_at?: string
@@ -621,6 +633,7 @@ export type Database = {
           status: Database["public"]["Enums"]["convite_status"]
           token: string
         }
+        ComputedFields: never
         Insert: {
           accepted_at?: string | null
           cliente_id?: string | null
@@ -670,6 +683,7 @@ export type Database = {
           updated_at: string
           valor: number
         }
+        ComputedFields: never
         Insert: {
           categoria?: string | null
           created_at?: string
@@ -718,6 +732,7 @@ export type Database = {
           updated_at: string
           valor_total: number
         }
+        ComputedFields: never
         Insert: {
           cliente_id: string
           created_at?: string
@@ -783,6 +798,7 @@ export type Database = {
           valor_total: number
           valor_unitario: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
@@ -869,6 +885,7 @@ export type Database = {
           valor_materiais: number | null
           valor_total: number | null
         }
+        ComputedFields: never
         Insert: {
           assinatura_url?: string | null
           chamado_id?: string | null
@@ -967,6 +984,7 @@ export type Database = {
           valor_total: number
           valor_unitario: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1028,6 +1046,7 @@ export type Database = {
           nome: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           descricao?: string | null
@@ -1056,6 +1075,7 @@ export type Database = {
           modulo: string
           perfil_id: string
         }
+        ComputedFields: never
         Insert: {
           edicao?: boolean | null
           id?: string
@@ -1090,6 +1110,7 @@ export type Database = {
           updated_at: string
           valor_mensal: number
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           created_at?: string
@@ -1124,6 +1145,7 @@ export type Database = {
           updated_at: string
           venda: number
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           created_at?: string
@@ -1166,6 +1188,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean
           avatar_url?: string | null
@@ -1217,6 +1240,7 @@ export type Database = {
           updated_at: string | null
           venda: number | null
         }
+        ComputedFields: never
         Insert: {
           ativo?: boolean | null
           created_at?: string | null
@@ -1306,12 +1330,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1335,11 +1359,11 @@ export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1360,11 +1384,11 @@ export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
     | keyof DefaultSchema["Tables"]
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1385,11 +1409,11 @@ export type Enums<
   DefaultSchemaEnumNameOrOptions extends
     | keyof DefaultSchema["Enums"]
     | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never,
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -1402,11 +1426,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never,
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
