@@ -3,8 +3,7 @@ import { Check, Star, Phone, Clock, Shield, Zap } from 'lucide-react';
 const plans = [
   {
     name: 'Essencial',
-    price: 'R$ 297',
-    period: '/mês',
+    price: 'Consulte',
     description: 'Ideal para pequenas empresas',
     features: [
       'Suporte remoto',
@@ -16,8 +15,7 @@ const plans = [
   },
   {
     name: 'Profissional',
-    price: 'R$ 497',
-    period: '/mês',
+    price: 'Consulte',
     description: 'O mais escolhido pelos nossos clientes',
     features: [
       'Suporte completo',
@@ -29,8 +27,7 @@ const plans = [
   },
   {
     name: 'Premium',
-    price: 'R$ 897',
-    period: '/mês',
+    price: 'Consulte',
     description: 'Para empresas que exigem o máximo',
     features: [
       'Plantão',
@@ -42,9 +39,8 @@ const plans = [
   },
   {
     name: 'Corporativo',
-    price: 'A partir de R$ 1.500',
-    period: '/mês',
-    description: 'Sob consulta',
+    price: 'Consulte',
+    description: 'Para operações de maior porte',
     features: [
       'TI dedicado',
       'SLA personalizado',
@@ -56,9 +52,9 @@ const plans = [
 ];
 
 const emergencyRates = [
-  { time: 'Sem contrato', price: 'R$ 280/h' },
-  { time: 'Após 22h', price: 'R$ 480/h' },
-  { time: 'Após 01h', price: 'R$ 720/h' },
+  { time: 'Sem contrato', price: 'Consulte' },
+  { time: 'Após 22h', price: 'Consulte' },
+  { time: 'Após 01h', price: 'Consulte' },
 ];
 
 export function Plans() {
@@ -72,7 +68,7 @@ export function Plans() {
             Escolha o Plano Ideal
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Planos flexíveis para atender empresas de todos os portes, com suporte de qualidade e preço justo.
+            Planos flexíveis para atender empresas de todos os portes, com suporte de qualidade. Consulte os valores para a sua empresa.
           </p>
           <div className="w-20 h-1 bg-accent mx-auto rounded-full mt-6" />
         </div>
@@ -109,9 +105,6 @@ export function Plans() {
                 <span className={`text-3xl font-bold ${plan.highlighted ? 'text-white' : 'text-foreground'}`}>
                   {plan.price}
                 </span>
-                <span className={`text-sm ${plan.highlighted ? 'text-white/70' : 'text-muted-foreground'}`}>
-                  {plan.period}
-                </span>
               </div>
 
               {/* Features */}
@@ -137,7 +130,7 @@ export function Plans() {
                     : 'bg-primary text-primary-foreground hover:opacity-90'
                 }`}
               >
-                Contratar
+                Consultar valores
               </a>
             </div>
           ))}

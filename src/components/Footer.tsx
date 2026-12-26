@@ -3,13 +3,13 @@ import { Link } from 'react-router-dom';
 import logoBranco from '@/assets/logo-branco.png';
 
 const navLinks = [
-  { name: 'Home', href: '#home' },
-  { name: 'Sobre', href: '#sobre' },
-  { name: 'Serviços', href: '#servicos' },
-  { name: 'Soluções', href: '#solucoes' },
-  { name: 'Planos', href: '#planos' },
-  { name: 'Diferenciais', href: '#diferenciais' },
-  { name: 'Contato', href: '#contato' },
+  { name: 'Início', href: '/' },
+  { name: 'Tecnologia para Empresas', href: '/tecnologia' },
+  { name: 'Desenvolvimento', href: '/desenvolvimento' },
+  { name: 'Serviços', href: '/tecnologia#servicos' },
+  { name: 'Soluções', href: '/tecnologia#solucoes' },
+  { name: 'Planos', href: '/tecnologia#planos' },
+  { name: 'Contato', href: '/tecnologia#contato' },
 ];
 
 export function Footer() {
@@ -23,7 +23,7 @@ export function Footer() {
           <div className="lg:col-span-2">
             <img src={logoBranco} alt="Testoni Tecnologia" className="h-10 w-auto mb-6" />
             <p className="text-white/70 mb-6 max-w-md">
-              Atenção em Tecnologia para Empresas. Soluções completas em infraestrutura, segurança, comunicação e suporte empresarial em Balneário Camboriú e região.
+              Atenção em Tecnologia para Empresas. Infraestrutura, segurança, comunicação, suporte e desenvolvimento de sistemas em Balneário Camboriú e região.
             </p>
             <div className="flex items-center gap-4">
               <a
@@ -44,12 +44,12 @@ export function Footer() {
             <ul className="space-y-3">
               {navLinks.map((link) => (
                 <li key={link.name}>
-                  <a
-                    href={link.href}
+                  <Link
+                    to={link.href}
                     className="text-white/70 hover:text-white transition-colors"
                   >
                     {link.name}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -156,7 +156,7 @@ export function Footer() {
               © {currentYear} Testoni Tecnologia. Todos os direitos reservados.
             </p>
             <p className="text-sm text-white/50">
-              Suporte de TI em Balneário Camboriú — SC
+              Suporte de TI e desenvolvimento de sistemas em Balneário Camboriú — SC
             </p>
           </div>
         </div>

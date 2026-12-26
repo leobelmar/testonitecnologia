@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Seo } from '@/components/Seo';
 import { 
   ArrowLeft, ArrowRight, UtensilsCrossed, BarChart3, ClipboardList, 
   GraduationCap, Monitor, Landmark, Users, Lightbulb, CheckCircle,
@@ -105,6 +106,11 @@ const resultadosFinais = [
 export default function ConsultoriaAB() {
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Consultoria e Tecnologia para Bares, Restaurantes e Casas Noturnas | Testoni Tecnologia"
+        description="Diagnóstico, padronização, engenharia de cardápio, treinamento, controle financeiro e tecnologia para bares, restaurantes e casas noturnas."
+        path="/consultoria-ab"
+      />
       {/* Hero */}
       <section className="relative min-h-[70vh] flex items-center overflow-hidden" style={{ background: 'var(--gradient-hero)' }}>
         <div className="absolute inset-0 opacity-10">
@@ -113,7 +119,7 @@ export default function ConsultoriaAB() {
         <div className="absolute top-20 right-10 w-72 h-72 bg-white/5 rounded-full blur-3xl animate-pulse" />
 
         <div className="container-width section-padding relative z-10 pt-32">
-          <Link to="/" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors text-sm">
+          <Link to="/tecnologia" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors text-sm">
             <ArrowLeft className="h-4 w-4" /> Voltar ao site
           </Link>
           <div className="max-w-4xl">
@@ -313,7 +319,7 @@ export default function ConsultoriaAB() {
 
       {/* Footer link */}
       <div className="section-padding bg-background text-center">
-        <Link to="/" className="inline-flex items-center gap-2 text-primary hover:text-accent transition-colors font-medium">
+        <Link to="/tecnologia" className="inline-flex items-center gap-2 text-primary hover:text-accent transition-colors font-medium">
           <ArrowLeft className="h-4 w-4" /> Voltar ao site principal
         </Link>
       </div>

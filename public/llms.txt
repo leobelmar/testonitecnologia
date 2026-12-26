@@ -1,0 +1,33 @@
+# Testoni Tecnologia
+
+> Empresa de tecnologia de Balneário Camboriú – SC, Brasil, em atividade desde 2011. Atua em duas frentes: serviços de informática e tecnologia para empresas (suporte de TI, redes, segurança eletrônica, telefonia VoIP) e desenvolvimento de sistemas, aplicativos e sites sob medida. Slogan: "Atenção em Tecnologia para Empresas".
+
+Atendimento em português, direto com o responsável técnico. Valores de planos, atendimentos e projetos são informados sob consulta. Contato por WhatsApp: +55 47 99285-8578. Endereço: Av. Santa Amaro, 1749, Balneário Camboriú – SC.
+
+## Páginas principais
+
+- [Início](https://testonitecnologia.lovable.app/): escolha entre serviços de tecnologia e desenvolvimento.
+- [Tecnologia para Empresas](https://testonitecnologia.lovable.app/tecnologia): suporte de TI, terceirização, redes, segurança eletrônica, telefonia VoIP, planos de atendimento e diferenciais.
+- [Desenvolvimento](https://testonitecnologia.lovable.app/desenvolvimento): desenvolvimento de sistemas, aplicativos e sites, com os projetos entregues.
+
+## Projetos de desenvolvimento entregues
+
+- SC Poker: plataforma de gestão de clubes de poker (clubes, torneios, home games, cash game, caixa, relatórios e auditoria).
+- FastChef: compras, validade e estoque para restaurantes, bares e cozinhas, com etiquetas de validade em QR code.
+- Rumo: gestor de tarefas por setor, com rotinas, aprovações e relatórios.
+- Livro Caixa SC: controle financeiro para empresas, com contas a pagar e a receber e fluxo de caixa projetado.
+- Six Hub: central que reúne sistemas por assinatura em uma só conta.
+- EDI Serviços Temporários: site e plataforma de gestão de prestadores, vagas, escala e presença por GPS.
+- A4 Elevadores — Gestão de Serviços: da ordem de venda à execução, com materiais, agenda de técnicos e obras.
+- Náutica Experience: plataforma de aluguel de lanchas e iates no litoral de Santa Catarina.
+- Feirinos dos Só os Fortes: site de confraria com solicitação de convite e confirmação de presença em eventos.
+- Sistema de RH: novo sistema completo de ponto, escalas, folha, horas extras e rescisões, originado do módulo de RH do SC Poker.
+
+## Gestão especializada por segmento
+
+- [Bares, Restaurantes e Casas Noturnas](https://testonitecnologia.lovable.app/consultoria-ab): consultoria de operação e tecnologia para alimentos e bebidas.
+- [Hotéis e Resorts](https://testonitecnologia.lovable.app/consultoria-hotelaria): Wi-Fi para hóspedes, IPTV, telefonia, segurança e suporte multilíngue.
+- [Construtoras](https://testonitecnologia.lovable.app/consultoria-construtoras): tecnologia do canteiro de obras à entrega do empreendimento.
+- [Condomínios](https://testonitecnologia.lovable.app/consultoria-condominios): câmeras, portões, interfones e controle de acesso; mais de 237 condomínios atendidos nos últimos 10 anos.
+- [Parques e Atrações Turísticas](https://testonitecnologia.lovable.app/consultoria-parques): bilheteria digital, PDV integrado e Wi-Fi para visitantes.
+- [Franquias e Shoppings](https://testonitecnologia.lovable.app/consultoria-franquias): implantação de tecnologia em lojas e franquias.

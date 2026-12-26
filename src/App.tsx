@@ -10,6 +10,7 @@ import { ScrollToTop } from "@/components/ScrollToTop";
 
 // Pages - Site institucional
 import Index from "./pages/Index";
+import Tecnologia from "./pages/Tecnologia";
 import ConsultoriaAB from "./pages/ConsultoriaAB";
 import ConsultoriaHotelaria from "./pages/ConsultoriaHotelaria";
 import ConsultoriaConstrutoras from "./pages/ConsultoriaConstrutoras";
@@ -56,6 +57,7 @@ const App = () => (
           <Routes>
             {/* Site institucional */}
             <Route path="/" element={<Index />} />
+            <Route path="/tecnologia" element={<Tecnologia />} />
             <Route path="/consultoria-ab" element={<ConsultoriaAB />} />
             <Route path="/consultoria-hotelaria" element={<ConsultoriaHotelaria />} />
             <Route path="/consultoria-construtoras" element={<ConsultoriaConstrutoras />} />

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Seo } from '@/components/Seo';
 import {
   ArrowLeft, ArrowRight, CheckCircle, Ticket, Camera, Shield,
   Wifi, Cable, Cpu, Users, ShoppingCart, Smartphone,
@@ -90,6 +91,11 @@ const resultados = [
 export default function ConsultoriaParques() {
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Tecnologia para Parques e Atrações Turísticas | Testoni Tecnologia"
+        description="Bilheteria digital, PDV integrado, Wi-Fi para visitantes e análise de receita para parques e atrações turísticas venderem mais."
+        path="/consultoria-parques"
+      />
       {/* Hero */}
       <section className="relative min-h-[80vh] flex items-center overflow-hidden" style={{ background: 'var(--gradient-hero)' }}>
         <div className="absolute inset-0 opacity-10">
@@ -99,7 +105,7 @@ export default function ConsultoriaParques() {
         <div className="absolute bottom-10 left-20 w-64 h-64 bg-white/3 rounded-full blur-2xl animate-pulse" style={{ animationDelay: '1.2s' }} />
 
         <div className="container-width section-padding relative z-10 pt-32">
-          <Link to="/" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors text-sm">
+          <Link to="/tecnologia" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors text-sm">
             <ArrowLeft className="h-4 w-4" /> Voltar ao site
           </Link>
           <div className="max-w-4xl">
@@ -285,7 +291,7 @@ export default function ConsultoriaParques() {
 
       {/* Footer link */}
       <div className="section-padding bg-background text-center">
-        <Link to="/" className="inline-flex items-center gap-2 text-primary hover:text-accent transition-colors font-medium">
+        <Link to="/tecnologia" className="inline-flex items-center gap-2 text-primary hover:text-accent transition-colors font-medium">
           <ArrowLeft className="h-4 w-4" /> Voltar ao site principal
         </Link>
       </div>

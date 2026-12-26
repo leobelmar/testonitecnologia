@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Seo } from '@/components/Seo';
 import {
   ArrowLeft, ArrowRight, Building2, Wifi, Camera, Cable,
   Shield, CheckCircle, HardHat, Eye, Zap, Server,
@@ -109,6 +110,11 @@ const diferenciais = [
 export default function ConsultoriaConstrutoras() {
   return (
     <div className="min-h-screen bg-background">
+      <Seo
+        title="Tecnologia para Construtoras, da Obra à Entrega | Testoni Tecnologia"
+        description="Infraestrutura de tecnologia para o canteiro de obras, para o empreendimento e para o escritório da construtora."
+        path="/consultoria-construtoras"
+      />
       {/* Hero */}
       <section className="relative min-h-[70vh] flex items-center overflow-hidden" style={{ background: 'var(--gradient-hero)' }}>
         <div className="absolute inset-0 opacity-10">
@@ -119,7 +125,7 @@ export default function ConsultoriaConstrutoras() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-white/[0.02] rounded-full blur-3xl" />
 
         <div className="container-width section-padding relative z-10 pt-32">
-          <Link to="/" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors text-sm">
+          <Link to="/tecnologia" className="inline-flex items-center gap-2 text-white/70 hover:text-white mb-8 transition-colors text-sm">
             <ArrowLeft className="h-4 w-4" /> Voltar ao site
           </Link>
           <div className="max-w-4xl">
@@ -336,7 +342,7 @@ export default function ConsultoriaConstrutoras() {
 
       {/* Footer link */}
       <div className="section-padding bg-background text-center">
-        <Link to="/" className="inline-flex items-center gap-2 text-primary hover:text-accent transition-colors font-medium">
+        <Link to="/tecnologia" className="inline-flex items-center gap-2 text-primary hover:text-accent transition-colors font-medium">
           <ArrowLeft className="h-4 w-4" /> Voltar ao site principal
         </Link>
       </div>

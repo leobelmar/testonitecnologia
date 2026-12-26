@@ -3,9 +3,6 @@ import { Link } from 'react-router-dom';
 import { Menu, X, Phone, User } from 'lucide-react';
 
 const navLinks = [{
-  name: 'Home',
-  href: '#home'
-}, {
   name: 'Sobre',
   href: '#sobre'
 }, {
@@ -18,8 +15,8 @@ const navLinks = [{
   name: 'Planos',
   href: '#planos'
 }, {
-  name: 'Diferenciais',
-  href: '#diferenciais'
+  name: 'Desenvolvimento',
+  href: '/desenvolvimento'
 }, {
   name: 'Contato',
   href: '#contato'
@@ -42,13 +39,17 @@ export function Header() {
       <div className="container-width section-padding !py-4 bg-navy-deep">
         <nav className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#home" className="flex items-center">
-            <img alt="Testoni Tecnologia" className="h-8 sm:h-10 w-auto" src="/lovable-uploads/9d3f4336-934b-41bf-a635-e61103b89d56.png" />
-          </a>
+          <Link to="/" className="flex items-center shrink-0" aria-label="Testoni Tecnologia — início">
+            <img alt="Testoni Tecnologia" className="h-8 sm:h-10 xl:h-8 2xl:h-10 w-auto" src="/lovable-uploads/9d3f4336-934b-41bf-a635-e61103b89d56.png" />
+          </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-8">
-            {navLinks.map(link => (
+          <div className="hidden xl:flex items-center gap-7">
+            {navLinks.map(link => link.href.startsWith('/') ? (
+              <Link key={link.name} to={link.href} className="text-sm font-medium transition-colors link-underline text-primary-foreground">
+                {link.name}
+              </Link>
+            ) : (
               <a key={link.name} href={link.href} className="text-sm font-medium transition-colors link-underline text-primary-foreground">
                 {link.name}
               </a>
@@ -56,7 +57,7 @@ export function Header() {
           </div>
 
           {/* CTA Buttons - Desktop */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3 whitespace-nowrap">
             <Link 
               to="/auth" 
               className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-white/90 hover:text-white transition-colors border border-white/20 rounded-lg hover:bg-white/10"
@@ -76,16 +77,25 @@ export function Header() {
           </div>
 
           {/* Mobile Menu Button */}
-          <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="lg:hidden p-2 text-foreground" aria-label="Menu">
+          <button onClick={() => setIsMenuOpen(!isMenuOpen)} className="xl:hidden p-2 text-white" aria-label="Menu">
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </nav>
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="lg:hidden absolute top-full left-0 right-0 bg-background border-t border-border shadow-lg animate-fade-in">
+          <div className="xl:hidden absolute top-full left-0 right-0 bg-background border-t border-border shadow-lg animate-fade-in">
             <div className="flex flex-col p-4 space-y-4">
-              {navLinks.map(link => (
+              {navLinks.map(link => link.href.startsWith('/') ? (
+                <Link
+                  key={link.name}
+                  to={link.href}
+                  onClick={() => setIsMenuOpen(false)}
+                  className="text-foreground/80 hover:text-primary py-2 border-b border-border/50 last:border-0"
+                >
+                  {link.name}
+                </Link>
+              ) : (
                 <a 
                   key={link.name} 
                   href={link.href} 
