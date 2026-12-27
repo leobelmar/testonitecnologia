@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798379345953,
+      "tag": "0000_restringe_leitura_perfis_e_download_arquivos",
+      "breakpoints": true
+    }
+  ]
+}
