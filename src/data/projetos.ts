@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { LayoutGrid, Wallet } from 'lucide-react';
+import { Building2, LayoutGrid, Users, Wallet } from 'lucide-react';
 import scpoker from '@/assets/projetos/scpoker.jpg.asset.json';
 import fastchef from '@/assets/projetos/fastchef.jpg.asset.json';
 import rumo from '@/assets/projetos/rumo.jpg.asset.json';
@@ -105,6 +105,32 @@ export const gruposProjetos: GrupoProjetos[] = [
     titulo: 'Sob medida para clientes',
     descricao: 'Sistemas desenhados em cima da operação de cada cliente.',
     projetos: [
+      {
+        nome: 'Grupo de Elite',
+        segmento: 'Comunidade privada de empresários e investidores',
+        resumo:
+          'Site institucional e plataforma de gestão que conectam os membros e organizam a rotina de uma comunidade empresarial privada.',
+        entregas: [
+          'Site com a identidade, os valores e a proposta da comunidade',
+          'Área dos membros com calendário, avisos e documentos',
+          'Gestão de membros, reuniões e votações',
+          'Controle de mensalidades e cobranças por Pix',
+        ],
+        icone: Users,
+      },
+      {
+        nome: 'Elevare ERP',
+        segmento: 'Gestão integrada de empresas de elevadores',
+        resumo:
+          'Sistema que reúne obras, compras, estoque, manutenção e financeiro para acompanhar a operação da empresa em um só lugar.',
+        entregas: [
+          'Gestão de obras e elevadores com tarefas por fase',
+          'Compras com cronograma e controle de estoque e peças',
+          'Manutenção com ordens de serviço e atendimentos recorrentes',
+          'Financeiro, contratos, garantias e relatórios de obras',
+        ],
+        icone: Building2,
+      },
       {
         nome: 'EDI Serviços Temporários',
         segmento: 'Mão de obra temporária',

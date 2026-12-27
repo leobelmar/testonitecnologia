@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://testonitecnologia.lovable.app/sitemap.xml
+Sitemap: https://testonitecnologia.com.br/sitemap.xml

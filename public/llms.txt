@@ -6,9 +6,9 @@ Atendimento em português, direto com o responsável técnico. Valores de planos
 
 ## Páginas principais
 
-- [Início](https://testonitecnologia.lovable.app/): escolha entre serviços de tecnologia e desenvolvimento.
-- [Tecnologia para Empresas](https://testonitecnologia.lovable.app/tecnologia): suporte de TI, terceirização, redes, segurança eletrônica, telefonia VoIP, planos de atendimento e diferenciais.
-- [Desenvolvimento](https://testonitecnologia.lovable.app/desenvolvimento): desenvolvimento de sistemas, aplicativos e sites, com os projetos entregues.
+- [Início](https://testonitecnologia.com.br/): escolha entre serviços de tecnologia e desenvolvimento.
+- [Tecnologia para Empresas](https://testonitecnologia.com.br/tecnologia): suporte de TI, terceirização, redes, segurança eletrônica, telefonia VoIP, planos de atendimento e diferenciais.
+- [Desenvolvimento](https://testonitecnologia.com.br/desenvolvimento): desenvolvimento de sistemas, aplicativos e sites, com os projetos entregues.
 
 ## Projetos de desenvolvimento entregues
 
@@ -18,6 +18,8 @@ Atendimento em português, direto com o responsável técnico. Valores de planos
 - Livro Caixa SC: controle financeiro para empresas, com contas a pagar e a receber e fluxo de caixa projetado.
 - Six Hub: central que reúne sistemas por assinatura em uma só conta.
 - EDI Serviços Temporários: site e plataforma de gestão de prestadores, vagas, escala e presença por GPS.
+- Grupo de Elite: site institucional e plataforma de comunidade privada de empresários e investidores, com gestão de membros, reuniões, votações, documentos e cobranças por Pix.
+- Elevare ERP: gestão integrada para empresas de elevadores, com obras por fase, compras, estoque, manutenção, financeiro, contratos e garantias.
 - A4 Elevadores — Gestão de Serviços: da ordem de venda à execução, com materiais, agenda de técnicos e obras.
 - Náutica Experience: plataforma de aluguel de lanchas e iates no litoral de Santa Catarina.
 - Feirinos dos Só os Fortes: site de confraria com solicitação de convite e confirmação de presença em eventos.
@@ -25,9 +27,9 @@ Atendimento em português, direto com o responsável técnico. Valores de planos
 
 ## Gestão especializada por segmento
 
-- [Bares, Restaurantes e Casas Noturnas](https://testonitecnologia.lovable.app/consultoria-ab): consultoria de operação e tecnologia para alimentos e bebidas.
-- [Hotéis e Resorts](https://testonitecnologia.lovable.app/consultoria-hotelaria): Wi-Fi para hóspedes, IPTV, telefonia, segurança e suporte multilíngue.
-- [Construtoras](https://testonitecnologia.lovable.app/consultoria-construtoras): tecnologia do canteiro de obras à entrega do empreendimento.
-- [Condomínios](https://testonitecnologia.lovable.app/consultoria-condominios): câmeras, portões, interfones e controle de acesso; mais de 237 condomínios atendidos nos últimos 10 anos.
-- [Parques e Atrações Turísticas](https://testonitecnologia.lovable.app/consultoria-parques): bilheteria digital, PDV integrado e Wi-Fi para visitantes.
-- [Franquias e Shoppings](https://testonitecnologia.lovable.app/consultoria-franquias): implantação de tecnologia em lojas e franquias.
+- [Bares, Restaurantes e Casas Noturnas](https://testonitecnologia.com.br/consultoria-ab): consultoria de operação e tecnologia para alimentos e bebidas.
+- [Hotéis e Resorts](https://testonitecnologia.com.br/consultoria-hotelaria): Wi-Fi para hóspedes, IPTV, telefonia, segurança e suporte multilíngue.
+- [Construtoras](https://testonitecnologia.com.br/consultoria-construtoras): tecnologia do canteiro de obras à entrega do empreendimento.
+- [Condomínios](https://testonitecnologia.com.br/consultoria-condominios): câmeras, portões, interfones e controle de acesso; mais de 237 condomínios atendidos nos últimos 10 anos.
+- [Parques e Atrações Turísticas](https://testonitecnologia.com.br/consultoria-parques): bilheteria digital, PDV integrado e Wi-Fi para visitantes.
+- [Franquias e Shoppings](https://testonitecnologia.com.br/consultoria-franquias): implantação de tecnologia em lojas e franquias.

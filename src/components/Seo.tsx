@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 
 // Endereço público do site: usado no link canônico e no og:url de cada página.
-export const SITE_URL = 'https://testonitecnologia.lovable.app';
+export const SITE_URL = 'https://testonitecnologia.com.br';
 
 interface SeoProps {
   title: string;
