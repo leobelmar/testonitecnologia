@@ -23,7 +23,7 @@ Atendimento em português, direto com o responsável técnico. Valores de planos
 - A4 Elevadores — Gestão de Serviços: da ordem de venda à execução, com materiais, agenda de técnicos e obras.
 - Náutica Experience: plataforma de aluguel de lanchas e iates no litoral de Santa Catarina.
 - Feirinos dos Só os Fortes: site de confraria com solicitação de convite e confirmação de presença em eventos.
-- Sistema de RH: novo sistema completo de ponto, escalas, folha, horas extras e rescisões, originado do módulo de RH do SC Poker.
+- Registro Ponto: sistema completo de RH, com ponto, escalas, folha, horas extras e rescisões, originado do módulo de RH do SC Poker. Sua versão independente está em preparação.
 
 ## Gestão especializada por segmento
 

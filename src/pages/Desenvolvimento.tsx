@@ -206,7 +206,7 @@ export default function Desenvolvimento() {
         </div>
       </section>
 
-      {/* Lançamento RH */}
+      {/* Registro Ponto */}
       <section className="px-4 sm:px-6 lg:px-8 pb-16 sm:pb-20 bg-background">
         <div className="container-width">
           <div className="rounded-3xl overflow-hidden text-white p-8 sm:p-12 lg:p-14" style={{ background: 'var(--gradient-hero)' }}>
@@ -214,13 +214,13 @@ export default function Desenvolvimento() {
               <div>
                 <div className="inline-flex items-center gap-2 bg-white text-navy-deep rounded-full px-4 py-1.5 mb-6 text-sm font-semibold">
                   <Sparkles className="h-4 w-4" />
-                  Lançamento
+                  Em preparação
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-bold leading-tight mb-4">
-                  Sistema de RH completo
+                  Registro Ponto
                 </h2>
                 <p className="text-white/80 text-lg leading-relaxed mb-4">
-                  Nasceu como o módulo de RH do SC Poker, rodando na operação diária dos clubes. Cresceu tanto que virou um sistema novo e completo, pronto para qualquer empresa.
+                  Nasceu como o módulo de RH do SC Poker, na operação diária dos clubes. Agora estamos preparando sua versão independente: um sistema completo de RH para empresas.
                 </p>
                 <p className="text-white/70 leading-relaxed mb-8">
                   Do registro de ponto à folha, tudo no mesmo lugar e com as regras da sua empresa.
